@@ -26,6 +26,7 @@ FFRS\Binaries\Win64\
 └── dwmapi.dll
 ```
 
+> [!NOTE]
 > If already using UE4SS, extract only the `ue4ss\Mods\GamepadIconSwap` folder into your existing UE4SS `Mods` folder.
 
 To switch icon sets later, edit this line at the top of `ue4ss\Mods\GamepadIconSwap\Scripts\main.lua`:
