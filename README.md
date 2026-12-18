@@ -29,10 +29,11 @@ FFRS\Binaries\Win64\
 > [!NOTE]
 > If already using UE4SS, extract only the `ue4ss\Mods\GamepadIconSwap` folder into your existing UE4SS `Mods` folder.
 
-To switch icon sets later, edit this line at the top of `ue4ss\Mods\GamepadIconSwap\Scripts\main.lua`:
-```lua
-local ICONS = "PS5" -- or "PS4" or "Switch"
-```
+> [!TIP]
+> To switch icon sets later, edit this line at the top of `ue4ss\Mods\GamepadIconSwap\Scripts\main.lua`:
+> ```lua
+> local ICONS = "PS5" -- or "PS4" or "Switch"
+> ```
 
 ## Uninstall
 - **Remove the mod:** delete the `FFRS\Binaries\Win64\ue4ss\Mods\GamepadIconSwap` folder.
